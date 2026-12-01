@@ -188,6 +188,7 @@ Each entry states the one-line conclusion the page argues, so a citation can be 
 - Rugged Tablet for Cold Storage and Freezer Warehouses — Cold-store failures are thermal: capacity collapse near -20 C, condensation on every zone crossing, and gloves the touch panel ignores. https://xinhongsmart.com/insights/cold-storage-rugged-tablet/
 
 ### Choosing and buying
+- Rugged Tablets on the Shop Floor: MES Terminals and Mounting — line-side terminals fail on coolant, mounting, Wi-Fi handover and power before they fail on processing power. https://xinhongsmart.com/insights/shop-floor-rugged-tablet-mes-terminal/
 - Industrial Handheld PDA: Scanner Engine, Battery Life and OS Support — Specify the PDA from the workflow backwards, starting with the worst label you actually scan. https://xinhongsmart.com/insights/industrial-handheld-pda/
 - Warehouse Rugged Tablet Deployment: A Rollout Plan — Pickers running thousands of scans a shift are faster on a triggered handheld; receiving and forklift dashboards need the screen. https://xinhongsmart.com/insights/warehouse-rugged-tablet-guide/
 - Industrial Tablet Buying Guide 2026 — Buy against the environment and the duty cycle, not the headline spec. https://xinhongsmart.com/insights/industrial-tablet-buying-guide-2026/
