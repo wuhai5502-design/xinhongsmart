@@ -102,6 +102,8 @@ URL: https://xinhongsmart.com/products/handheld-pdas/5-inch-handheld-pda/
 - Positioning: BeiDou / GPS / GLONASS
 
 ### XH Series Industrial Terminals
+- Also in the handheld form factor: XH-100 5-inch biometric handheld, 188 x 80 x 19.8 mm, 400 g, NXP NFC, 2D imager, fingerprint FAP10/FAP20/FAP30 optional, 5,000 mAh, Android 10 — listed under biometric devices, same 5-inch class as the XH-150.
+
 URLs: https://xinhongsmart.com/products/biometric-devices/xh-100/ , https://xinhongsmart.com/products/handheld-pdas/xh-200/ , https://xinhongsmart.com/products/rugged-tablets/xh-300/ , https://xinhongsmart.com/products/biometric-devices/xh-400/ , https://xinhongsmart.com/products/rugged-tablets/xh-500/
 - XH series covers industrial tablets and handheld terminals in several screen sizes and platform configurations
 - Configured per project: display size, platform, memory, data-capture modules, OS version, housing color and branding
