@@ -245,7 +245,13 @@
       signal:ctrl?ctrl.signal:undefined
     }).then(function(r){
       clearTimeout(timer);clearTimeout(slowTimer);
-      if(!r.ok)throw new Error('http '+r.status);
+      /* Web3Forms sits behind a Cloudflare challenge. A browser on a flagged network
+         can get that challenge page back instead of JSON - so anything that is not a
+         JSON 2xx means "let the browser do a normal form POST", where the challenge is
+         handled natively and the redirect field brings the visitor back here. */
+      var ct=(r.headers&&r.headers.get)?(r.headers.get('content-type')||''):'';
+      if(!r.ok)throw new Error('fallback');
+      if(ct.indexOf('json')===-1)throw new Error('fallback');
       return r.json();
     }).then(function(d){
       if(d&&String(d.success)==='false')throw new Error('rejected');
@@ -253,8 +259,13 @@
       show(ok);
       report('contact_form');
       form.reset();
-    }).catch(function(){
+    }).catch(function(err){
       clearTimeout(timer);clearTimeout(slowTimer);
+      if(err&&err.message==='fallback'){
+        /* hand the submission to the browser: native POST, challenge if one appears,
+           then Web3Forms redirects to /contact/?sent=1 where the confirmation shows */
+        try{form.submit();return;}catch(e){}
+      }
       hide(sending);
       /* hand the visitor a message they can still send: nothing typed is lost */
       try{
