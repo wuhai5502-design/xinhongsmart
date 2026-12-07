@@ -96,7 +96,7 @@
           <p class="section-sub">Fields marked with an asterisk are required. Your details are used only to answer this enquiry — see the <a href="/privacy/">privacy policy</a>. Many questions are answered first in the <a href="/faq/">FAQ</a>.</p>
           <div id="enquiry-sending" role="status" style="display:none;margin:0 0 18px;padding:14px 16px;border:1px solid #c8d6ee;background:#f2f6fd;border-radius:8px;color:#1d3a6b;font-size:.95rem">Sending your enquiry&hellip; please keep this page open.<span id="enquiry-slow" style="display:none"> The mail relay is slow today, so this can take up to a minute. Your message is still being delivered &mdash; if you would rather not wait, <a href="https://wa.me/8618594279341?text=Hello%20Xinhong%20Smart%2C%20I%20have%20just%20sent%20an%20enquiry%20through%20your%20contact%20form." target="_blank" rel="noopener" style="color:#1d3a6b;text-decoration:underline">message us on WhatsApp</a> instead.</span></div>
           <div id="enquiry-sent" role="status" style="display:none;margin:0 0 18px;padding:14px 16px;border:1px solid #b7e0c2;background:#eef9f1;border-radius:8px;color:#12662f;font-size:.95rem">Thank you — your enquiry has been sent. We reply within one business day (GMT+8). For anything urgent, use WhatsApp +86 185 9427 9341.</div>
-          <div id="enquiry-failed" role="alert" style="display:none;margin:0 0 18px;padding:14px 16px;border:1px solid #e6c9a8;background:#fdf6ec;border-radius:8px;color:#8a5300;font-size:.95rem">We could not confirm that your message reached us. It may still have arrived &mdash; if you do not hear back within one business day, please message us on <a href="https://wa.me/8618594279341" style="color:#8a5300;text-decoration:underline">WhatsApp</a> or <a href="mailto:sales@xinhongsmart.com" style="color:#8a5300;text-decoration:underline">email</a>, and your details are still in the form above.</div>
+          <div id="enquiry-failed" role="alert" style="display:none;margin:0 0 18px;padding:14px 16px;border:1px solid #e6c9a8;background:#fdf6ec;border-radius:8px;color:#8a5300;font-size:.95rem">We could not confirm that your message reached us. It may still have arrived &mdash; if you do not hear back within one business day, use <strong>Email instead</strong> below: your details are already filled in. You can also message us on <a href="https://wa.me/8618594279341" style="color:#8a5300;text-decoration:underline">WhatsApp</a> or <a href="mailto:sales@xinhongsmart.com" style="color:#8a5300;text-decoration:underline">email</a>, and your details are still in the form above.</div>
           <form class="form" action="https://formsubmit.co/sales@xinhongsmart.com" method="POST">
             <input type="hidden" name="_next" value="https://xinhongsmart.com/contact/?sent=1">
             <input type="hidden" name="_subject" value="Website enquiry from xinhongsmart.com">
@@ -131,7 +131,7 @@
           </form>
           <div class="contact-also">
             <a class="btn btn-white" style="border:1px solid #cfdaeb" href="https://wa.me/8618594279341?text=Hello%20Xinhong%20Smart%2C%20I%20would%20like%20to%20discuss%20a%20device%20project." target="_blank" rel="noopener">WhatsApp instead <span aria-hidden="true">↗</span></a>
-            <a class="btn btn-white" style="border:1px solid #cfdaeb" href="mailto:sales@xinhongsmart.com?subject=Device%20project%20enquiry">Email instead <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-white" id="email-fallback" style="border:1px solid #cfdaeb" href="mailto:sales@xinhongsmart.com?subject=Device%20project%20enquiry">Email instead <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -185,6 +185,13 @@
   var label=btn.innerHTML;
   var busy=false;
 
+  /* formsubmit.co is the relay. When it is unreachable the submission is lost, so the
+     failure path now rebuilds the enquiry as a pre-filled email instead of only
+     apologising. To switch relay, set RELAY to a Web3Forms key and the same handler
+     posts there instead - the payload keys are mapped below. */
+  var WEB3FORMS_KEY='';
+  var FALLBACK=document.getElementById('email-fallback');
+
   function report(method){
     if(typeof gtag==='function'){gtag('event','generate_lead',{method:method,link_url:location.pathname});}
   }
@@ -215,11 +222,19 @@
     var ctrl=window.AbortController?new AbortController():null;
     var timer=setTimeout(function(){if(ctrl)ctrl.abort();},90000);
 
-    fetch('https://formsubmit.co/ajax/sales@xinhongsmart.com',{
+    var url=WEB3FORMS_KEY?'https://api.web3forms.com/submit':'https://formsubmit.co/ajax/sales@xinhongsmart.com';
+    var body=fd;
+    if(WEB3FORMS_KEY){
+      var o={access_key:WEB3FORMS_KEY,subject:'Project enquiry from xinhongsmart.com',
+             from_name:'xinhongsmart.com contact form'};
+      fd.forEach(function(v,k){if(v&&!o[k])o[k]=v;});
+      body=JSON.stringify(o);
+    }
+    fetch(url,{
       method:'POST',
-      body:fd,
+      body:body,
       keepalive:true, /* survives the visitor closing the tab mid-request */
-      headers:{'Accept':'application/json'},
+      headers:WEB3FORMS_KEY?{'Content-Type':'application/json','Accept':'application/json'}:{'Accept':'application/json'},
       signal:ctrl?ctrl.signal:undefined
     }).then(function(r){
       clearTimeout(timer);clearTimeout(slowTimer);
@@ -234,6 +249,16 @@
     }).catch(function(){
       clearTimeout(timer);clearTimeout(slowTimer);
       hide(sending);
+      /* hand the visitor a message they can still send: nothing typed is lost */
+      try{
+        var g=function(n){var el=form.querySelector('[name='+n+']');return el&&el.value?el.value.trim():'';};
+        var lines=['Name: '+g('name'),'Company: '+g('company'),'Email: '+g('email'),
+                   'Country: '+g('country'),'Need: '+g('interest'),'','Details:',g('message')].join('\n');
+        if(FALLBACK)FALLBACK.href='mailto:sales@xinhongsmart.com?subject='+
+          encodeURIComponent('Project enquiry - '+(g('company')||g('name')||'website'))+
+          '&body='+encodeURIComponent(lines);
+        if(fail)fail.setAttribute('data-prefilled','1');
+      }catch(e){}
       show(fail);
     }).then(function(){
       busy=false;
