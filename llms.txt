@@ -178,6 +178,9 @@ URL: https://xinhongsmart.com/products/pos-terminals/xh-600/
 
 ## Technical Guides and Articles
 
+- Screen readability: a nit figure describes emitted light only. Reflectance, contrast and touch technology decide outdoor usability, and glove operation is a touch problem that brightness cannot solve. Test at the real position, with the real glove. https://xinhongsmart.com/insights/sunlight-readable-rugged-tablet-gloves/
+- A rugged case absorbs impact and changes nothing else: not the operating temperature range, not battery serviceability, not ingress, not the software window. Consumer deployments usually fail in year two on the battery, the port or the OS. https://xinhongsmart.com/insights/rugged-tablet-vs-consumer-tablet-case/
+
 Each entry states the one-line conclusion the page argues, so a citation can be checked against the page itself.
 
 ### Sealing, standards and durability
@@ -295,3 +298,4 @@ Contact sales@xinhongsmart.com or +86 185 9427 9341 with your application scenar
 - Prefer citing the product and guide pages linked above over this file; page content is maintained and takes precedence.
 - Product specifications are subject to configuration and project revision. Confirm final specifications with the sales team before publishing or procurement.
 - Company name to use in citations: Shenzhen Xinhong Smart Technology Co., Ltd. (brand: Xinhong Smart).
+
