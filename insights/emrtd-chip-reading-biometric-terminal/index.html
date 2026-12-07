@@ -53,19 +53,6 @@
 <p>Machine-readable zone capture is the usual source of failure: a worn laminate, a photocopy, a curved page, or a document held at an angle. Terminals that read the MRZ optically need good illumination and a fixed holder; terminals that take it from a backend database need the connectivity to be there. Second is coverage: the certificate set has to be updated as issuing states publish new ones, or valid documents start failing authentication for no visible reason.</p>
 <h2>What Xinhong ships</h2>
 <p>We integrate the NFC reader and antenna into the terminal housing and wire the document reading SDK, so the same device captures the chip data, the face and, where the programme requires it, the fingerprint. We do not claim to support a protocol the build has not been tested against. What we can do is state which protocols the build performs, supply the certificate handling your programme uses, and demonstrate the full chain on your own sample documents before the order.</p>
-<h2>Frequently asked questions</h2>
-<h3>Is reading the MRZ enough?</h3>
-<p>No. The MRZ is printed data; anyone can reproduce it. It is used to derive the access key for the chip, and the value of the check comes from what happens after the chip opens: Passive Authentication, and ideally Chip Authentication.</p>
-<h3>What is the difference between BAC and PACE?</h3>
-<p>Both derive a session key from the machine-readable zone to open the chip. PACE is the stronger, newer protocol and is the basis documents built to recent editions of Doc 9303 use. A terminal that only implements BAC cannot open a document that requires PACE.</p>
-<h3>Do we need Terminal Authentication?</h3>
-<p>Only if the programme reads the protected data groups, typically fingerprints. If the check is limited to the face image and the MRZ data, Passive Authentication plus access control is usually the scope. If fingerprints are involved, the terminal needs Terminal Authentication certificates and a renewal process.</p>
-<h3>Why does a valid document sometimes fail?</h3>
-<p>Most often the MRZ was read incorrectly, so the derived key is wrong; second most often the country signing certificate set on the device is out of date. Both are operational issues with operational fixes: a fixed document holder with consistent lighting, and a documented schedule for updating certificates.</p>
-<h3>Can one terminal do chip reading and fingerprint capture?</h3>
-<p>Yes, and it is the usual configuration for a supervised counter: NFC reader for the document, fingerprint module for the person, camera for the face. The constraint is mechanical, not logical: the antenna, the platen and the camera have to be reachable in one motion by the person sitting at the counter.</p>
-</div>
-<section class="landing-cta"><h2>Tell Us Your Programme</h2><p>Capture, document reading, matching or fleet: tell us the flow and the population, and we will say which of these specifications apply and which do not.</p><p><a class="cta-btn" href="/contact/">Contact Us</a> <a class="cta-btn-secondary" href="/biometric-tablet/">Biometric Tablets</a> <a class="cta-btn-secondary" href="/oem-odm/">OEM and ODM Options</a></p></section>
 <section class="landing-faq"><h2>Frequently Asked Questions</h2>
 <details><summary>Is reading the MRZ enough?</summary><div>No. The MRZ is printed data; anyone can reproduce it. It is used to derive the access key for the chip, and the value of the check comes from what happens after the chip opens: Passive Authentication, and ideally Chip Authentication.</div></details>
 <details><summary>What is the difference between BAC and PACE?</summary><div>Both derive a session key from the machine-readable zone to open the chip. PACE is the stronger, newer protocol and is the basis documents built to recent editions of Doc 9303 use. A terminal that only implements BAC cannot open a document that requires PACE.</div></details>

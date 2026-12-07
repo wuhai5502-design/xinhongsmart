@@ -55,19 +55,6 @@
 <p>Deduplication inherits the capture quality of the enrolment record. A marginal fingerprint that passes enrolment becomes a candidate list that a reviewer cannot resolve. So the terminal specification matters here more than anywhere else: minimum quality score enforced at capture, the right platen for the population, and a rejection log that makes a rising failure rate visible. Records captured badly are the most expensive records in the programme.</p>
 <h2>What Xinhong ships</h2>
 <p>We supply the capture devices and the integration work that feeds your ABIS; we do not sell the matching backend. What we can do is make sure the records arriving at the ABIS are good enough to be decidable, and demonstrate capture quality on a pilot before the fleet is built.</p>
-<h2>Frequently asked questions</h2>
-<h3>Is 1:N identification the same as 1:1 verification?</h3>
-<p>No. Verification compares one person against one claimed record and returns yes or no. Identification searches a population and returns a ranked candidate list, which then needs a policy and a person to interpret it. The hardware may be identical; the system around it is not.</p>
-<h3>Can we skip demographic deduplication?</h3>
-<p>You can, but you will pay for it in search volume and in reviewer time. A demographic pre-filter removes candidates biometrics would have to consider, and a demographic mismatch is usually conclusive. Most platforms built for national ID run both stages.</p>
-<h3>How many candidates should the ABIS return?</h3>
-<p>Enough that a true duplicate is inside the list, few enough that reviewers can clear the queue. Ten is a common starting point for fingerprints. Tune it during the pilot by checking how often the true match falls outside the returned set.</p>
-<h3>What happens to a borderline match?</h3>
-<p>It should go to a reviewer with a defined authority to merge or reject, and the decision should be logged. If the workflow has no such step, borderline cases are quietly resolved by whoever is at the terminal, which is how inconsistent records enter a national register.</p>
-<h3>Does better capture hardware reduce duplicate rates?</h3>
-<p>Indirectly, and substantially. Better capture produces fewer undecidable candidate lists. The deduplication rate itself is a property of the population and the algorithm, but the cost of adjudicating it is strongly influenced by capture quality.</p>
-</div>
-<section class="landing-cta"><h2>Tell Us Your Programme</h2><p>Capture, document reading, matching or fleet: tell us the flow and the population, and we will say which of these specifications apply and which do not.</p><p><a class="cta-btn" href="/contact/">Contact Us</a> <a class="cta-btn-secondary" href="/biometric-tablet/">Biometric Tablets</a> <a class="cta-btn-secondary" href="/oem-odm/">OEM and ODM Options</a></p></section>
 <section class="landing-faq"><h2>Frequently Asked Questions</h2>
 <details><summary>Is 1:N identification the same as 1:1 verification?</summary><div>No. Verification compares one person against one claimed record and returns yes or no. Identification searches a population and returns a ranked candidate list, which then needs a policy and a person to interpret it. The hardware may be identical; the system around it is not.</div></details>
 <details><summary>Can we skip demographic deduplication?</summary><div>You can, but you will pay for it in search volume and in reviewer time. A demographic pre-filter removes candidates biometrics would have to consider, and a demographic mismatch is usually conclusive. Most platforms built for national ID run both stages.</div></details>
