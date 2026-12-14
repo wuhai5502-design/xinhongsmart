@@ -962,4 +962,26 @@
       <image:caption>XH-800 8-inch IP68 rugged tablet with reinforced housing</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://xinhongsmart.com/insights/rugged-tablet-field-service-utilities/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xinhongsmart.com/uploads/xh-800-hero.jpg</image:loc>
+      <image:title>Rugged Tablets for Utilities and Field Service</image:title>
+      <image:caption>XH-800 8-inch IP68 rugged tablet for field inspection work</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xinhongsmart.com/insights/rugged-tablet-warranty-what-to-ask/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xinhongsmart.com/uploads/xh-500.jpg</image:loc>
+      <image:title>What a Rugged Tablet Warranty Should Cover</image:title>
+      <image:caption>XH-500 10.1-inch rugged tablet covered by a 12-month manufacturing warranty</image:caption>
+    </image:image>
+  </url>
 </urlset>

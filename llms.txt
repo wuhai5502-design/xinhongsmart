@@ -178,6 +178,9 @@ URL: https://xinhongsmart.com/products/pos-terminals/xh-600/
 
 ## Technical Guides and Articles
 
+- Field service and utilities: water, cold, drops, dead zones and vehicle power decide the device. A handheld for meter reading (XH-150, 242 g), an 8-inch IP68 tablet for inspection (XH-800), a 10.1-inch for the depot and supervision (XH-500), a 5G pogo dock build for vehicles (XH-700). https://xinhongsmart.com/insights/rugged-tablet-field-service-utilities/
+- Warranty: the standard is 12 months on manufacturing defects, extendable to 36 months on volume orders, with the scope written into the quotation and a warranty card shipped with the unit. Every unit is serialised and traceable to its production record. https://xinhongsmart.com/insights/rugged-tablet-warranty-what-to-ask/
+
 - Screen readability: a nit figure describes emitted light only. Reflectance, contrast and touch technology decide outdoor usability, and glove operation is a touch problem that brightness cannot solve. Test at the real position, with the real glove. https://xinhongsmart.com/insights/sunlight-readable-rugged-tablet-gloves/
 - A rugged case absorbs impact and changes nothing else: not the operating temperature range, not battery serviceability, not ingress, not the software window. Consumer deployments usually fail in year two on the battery, the port or the OS. https://xinhongsmart.com/insights/rugged-tablet-vs-consumer-tablet-case/
 
