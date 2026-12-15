@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://xinhongsmart.com/</loc>
     <lastmod>2026-12-15</lastmod>
@@ -288,7 +289,7 @@
   </url>
 <url>
     <loc>https://xinhongsmart.com/about/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://xinhongsmart.com/uploads/sz-bay-skyline.jpg</image:loc>
@@ -300,6 +301,15 @@
       <image:title>Three colleagues reviewing a device configuration on a tablet at a meeting table</image:title>
       <image:caption>Three colleagues reviewing a device configuration on a tablet at a meeting table</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://xinhongsmart.com/uploads/xinhong-smart-company-profile-poster.jpg</video:thumbnail_loc>
+      <video:title>Xinhong Smart company profile</video:title>
+      <video:description>A 40-second company profile: Shenzhen headquarters, field operations, the XH-700 5G rugged tablet, and the factory in Shenzhen with 2,000 m2, 3 production lines and 10,000 units per month capacity.</video:description>
+      <video:content_loc>https://xinhongsmart.com/uploads/xinhong-smart-company-profile.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-15T10:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 <url>
     <loc>https://xinhongsmart.com/products/document-devices/document-camera-scanner/</loc>
