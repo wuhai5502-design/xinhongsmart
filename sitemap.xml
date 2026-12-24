@@ -254,7 +254,7 @@
   </url>
 <url>
     <loc>https://xinhongsmart.com/insights/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://xinhongsmart.com/uploads/xh-700-hero-800.jpg</image:loc>
@@ -464,7 +464,7 @@
   </url>
 <url>
     <loc>https://xinhongsmart.com/insights/industrial-tablet-buying-guide-2026/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://xinhongsmart.com/uploads/blog/manufacturing-line.jpg</image:loc>
@@ -534,7 +534,7 @@
   </url>
 <url>
     <loc>https://xinhongsmart.com/insights/warehouse-rugged-tablet-guide/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://xinhongsmart.com/uploads/blog/manufacturing-line.jpg</image:loc>
@@ -965,7 +965,7 @@
   </url>
   <url>
     <loc>https://xinhongsmart.com/insights/rugged-tablet-field-service-utilities/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1057,6 +1057,17 @@
       <image:loc>https://xinhongsmart.com/uploads/xh-1000u-hero.jpg</image:loc>
       <image:title>XH-1000U 15.6-inch rugged laptop running Ubuntu</image:title>
       <image:caption>XH-1000U 15.6-inch rugged laptop running Ubuntu</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xinhongsmart.com/insights/what-is-a-rugged-laptop/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xinhongsmart.com/uploads/xh-1000-hero.jpg</image:loc>
+      <image:title>What Is a Rugged Laptop? Specs, Ratings and Buying Guide</image:title>
+      <image:caption>XH-1000 15.6-inch rugged laptop running Windows 11</image:caption>
     </image:image>
   </url>
 </urlset>

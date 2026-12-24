@@ -142,7 +142,6 @@ URL: https://xinhongsmart.com/products/biometric-devices/dual-screen-id-verifica
 - Face camera: 2 MP mono default, optional 2 MP binocular, adjustable
 - Optional: fingerprint sensor (256 × 360), social security card reading, barcode scanning, Gigabit Ethernet
 
-
 ### XH-1000 15.6-Inch Rugged Laptop (Windows 11)
 URL: https://xinhongsmart.com/products/rugged-laptops/xh-1000/
 - Display: 15.6-inch high-brightness display
@@ -197,6 +196,8 @@ URL: https://xinhongsmart.com/products/pos-terminals/xh-600/
 - Document digitization: government service counters, finance and accounting departments, archive digitization, paperless office
 
 ## Technical Guides and Articles
+
+- What is a rugged laptop: a rugged laptop is defined by tested ingress, drop and temperature limits plus field-service features; IP65, IP67, a 1.22 m drop rating, -20 to +55 °C (-40 to +60 °C optional), hot-swap battery and Windows 11 or Ubuntu builds explained. https://xinhongsmart.com/insights/what-is-a-rugged-laptop/
 
 - Industrial PDA software configuration: the requirements to write into an order - Android build, scanner profile and scan intent, kiosk, MDM, network, updates and the acceptance test. https://xinhongsmart.com/insights/industrial-pda-software-configuration-requirements/
 - FAP20 vs FAP30: FAP20 captures 300 x 400 px (15.24 x 20.32 mm) and FAP30 400 x 500 px (20.32 x 25.4 mm) at 500 ppi; choose by finger population, module and receiving-system requirement. https://xinhongsmart.com/insights/fap20-vs-fap30-fingerprint-module/
