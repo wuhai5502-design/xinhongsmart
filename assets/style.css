@@ -1,4 +1,4 @@
 /* Deprecated entry point. The real stylesheet moved to a versioned
    filename because Cloudflare ignores query strings in the cache key,
    so ?v= never busted the cache. Keep this file as a shim. */
-@import url("/assets/style-20261106.css");
+@import url("/assets/style-20261224.css");

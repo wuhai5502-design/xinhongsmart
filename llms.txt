@@ -1,9 +1,9 @@
 # Xinhong Smart
 # Shenzhen Xinhong Smart Technology Co., Ltd.
 
-> Xinhong Smart is a Shenzhen-based manufacturer of rugged mobile computing and identity verification hardware. The product range covers industrial rugged tablets (8-inch and 10-inch), handheld PDAs / mobile computers (5-inch and 6-inch), biometric handheld terminals, A3/A4 document camera scanners, digital signature pads, and dual-screen ID verification terminals. The company provides OEM/ODM services including interface, hardware, software and mechanical customization, plus SDK and API integration.
+> Xinhong Smart is a Shenzhen-based manufacturer of rugged mobile computing and identity verification hardware. The product range covers industrial rugged tablets (8-inch and 10-inch), handheld PDAs / mobile computers (5-inch and 6-inch), biometric handheld terminals, 15.6-inch rugged laptops (Windows 11 and Ubuntu builds), A3/A4 document camera scanners, digital signature pads, and dual-screen ID verification terminals. The company provides OEM/ODM services including interface, hardware, software and mechanical customization, plus SDK and API integration.
 >
-> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-11-20
+> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-12-24
 >
 > Official profiles: Facebook https://www.facebook.com/profile.php?id=61596085088002 | Instagram https://www.instagram.com/xinhongsmart/ | GitHub https://github.com/xinhongsmart | Issuu https://issuu.com/xinhongsmart | Made-in-China https://www.made-in-china.com/showroom/0668ba71f8339e2f
 
@@ -13,7 +13,7 @@
 - Brand name: Xinhong Smart
 - Location: Shenzhen, Guangdong, China
 - Business type: Manufacturer (hardware design, production, ODM/OEM)
-- Core products: Industrial rugged tablets, handheld PDAs, biometric handheld terminals, document camera scanners, digital signature pads, dual-screen ID verification terminals
+- Core products: Industrial rugged tablets, rugged laptops, handheld PDAs, biometric handheld terminals, document camera scanners, digital signature pads, dual-screen ID verification terminals
 - Data capture capabilities: 1D/2D barcode scanning, fingerprint capture, face recognition, RFID read/write, NFC, national ID card reading, high-resolution document imaging
 - Customization: Interface, hardware, software and mechanical (housing) customization; system / middleware / application-layer development; SDK and API integration
 - Typical applications: Warehousing and logistics, manufacturing and MES, field inspection and utilities, identity verification, voter registration, bank card issuance, border control, healthcare, retail, public sector
@@ -141,6 +141,26 @@ URL: https://xinhongsmart.com/products/biometric-devices/dual-screen-id-verifica
 - Document camera: 8 MP default, optional 12 MP / 16 MP, A3 and A4 capture
 - Face camera: 2 MP mono default, optional 2 MP binocular, adjustable
 - Optional: fingerprint sensor (256 × 360), social security card reading, barcode scanning, Gigabit Ethernet
+
+
+### XH-1000 15.6-Inch Rugged Laptop (Windows 11)
+URL: https://xinhongsmart.com/products/rugged-laptops/xh-1000/
+- Display: 15.6-inch high-brightness display
+- Platform: Intel Core i9-13900HK; NVIDIA RTX3070M 16 GB discrete graphics
+- Memory / storage: up to 64 GB memory; dual M.2 SSD
+- Chassis: all-aluminium body with rubber corner bumpers; IP65 sealing; 1.22 m drop rating
+- Temperature: -20 to +55 °C standard; -40 to +60 °C optional
+- Battery: pull-out battery bay for quick replacement and hot swap
+- Interfaces: dual LAN, HDMI, Type-C, serial; palm-rest fingerprint reader
+- OS: Windows 11 (XH-1000) or Ubuntu (XH-1000U); fixed at order
+- MOQ 2 units; sample in about 3 days; mass production about 25 days from sample approval
+
+### XH-1000U 15.6-Inch Rugged Laptop (Ubuntu)
+URL: https://xinhongsmart.com/products/rugged-laptops/xh-1000u/
+- Same 15.6-inch platform as the XH-1000, supplied with Ubuntu instead of Windows 11
+- Hardware: Intel Core i9-13900HK; NVIDIA RTX3070M 16 GB; up to 64 GB memory; dual M.2 SSD
+- Protection and power: IP65; 1.22 m drop; -20 to +55 °C (-40 to +60 °C optional); pull-out hot-swap battery
+- Interfaces: dual LAN, HDMI, Type-C, serial; palm-rest fingerprint reader
 
 ## Customization (OEM / ODM)
 
@@ -280,7 +300,7 @@ Contact sales@xinhongsmart.com or +86 185 9427 9341 with your application scenar
 
 - Home: https://xinhongsmart.com/
 - Products: https://xinhongsmart.com/products/
-- Product categories: rugged tablets https://xinhongsmart.com/products/rugged-tablets/ , handheld PDAs https://xinhongsmart.com/products/handheld-pdas/ , biometric devices https://xinhongsmart.com/products/biometric-devices/ , document devices https://xinhongsmart.com/products/document-devices/
+- Product categories: rugged tablets https://xinhongsmart.com/products/rugged-tablets/ , rugged laptops https://xinhongsmart.com/products/rugged-laptops/ , handheld PDAs https://xinhongsmart.com/products/handheld-pdas/ , biometric devices https://xinhongsmart.com/products/biometric-devices/ , document devices https://xinhongsmart.com/products/document-devices/
 - Biometric tablets (overview): https://xinhongsmart.com/biometric-tablet/
 - Customization (OEM/ODM): https://xinhongsmart.com/oem-odm/
   - Hardware customization: https://xinhongsmart.com/oem-odm/hardware-customization/
@@ -295,7 +315,7 @@ Contact sales@xinhongsmart.com or +86 185 9427 9341 with your application scenar
 - News and guides: https://xinhongsmart.com/insights/
 - About: https://xinhongsmart.com/about/
 - Contact and quotation: https://xinhongsmart.com/contact/
-- Datasheets: every product page offers a PDF, e.g. https://xinhongsmart.com/downloads/xh-700-datasheet.pdf
+- Datasheets: most product pages offer a PDF, e.g. https://xinhongsmart.com/downloads/xh-700-datasheet.pdf
 - HTML site map (all pages): https://xinhongsmart.com/sitemap/
 - Sitemap (XML): https://xinhongsmart.com/sitemap.xml
 
