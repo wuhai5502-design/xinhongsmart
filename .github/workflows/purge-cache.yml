@@ -29,8 +29,26 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Purge everything
+      # Keep previously cached pages available if the custom-domain certificate
+      # at Pages has expired. Preserve the original Host and TLS server name.
+      - name: Verify Pages and Cloudflare before invalidating cached HTML
         if: steps.creds.outputs.ready == 'true'
+        id: health
+        run: |
+          check_sitemap() {
+            curl --silent --show-error --fail --connect-timeout 8 --max-time 20 \
+              --retry 1 "$@" "https://xinhongsmart.com/sitemap.xml?deploy=${GITHUB_RUN_ID}" \
+              --output "$RUNNER_TEMP/sitemap-check.xml" &&
+              grep -q '<urlset ' "$RUNNER_TEMP/sitemap-check.xml"
+          }
+          if check_sitemap --connect-to xinhongsmart.com:443:wuhai5502-design.github.io:443 && check_sitemap; then
+            echo "healthy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Skipping cache purge. Check Pages HTTPS and Cloudflare, then rerun this workflow after recovery."
+          fi
+
+      - name: Purge everything
+        if: steps.creds.outputs.ready == 'true' && steps.health.outputs.healthy == 'true'
         env:
           TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
