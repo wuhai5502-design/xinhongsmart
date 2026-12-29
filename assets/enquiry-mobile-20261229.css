@@ -1,0 +1,10 @@
+/* Keep the fixed WhatsApp link clear of the quote form and product text on phones. */
+.xhs-wa-float[aria-label] {
+  width: 46px;
+  height: 46px;
+  padding: 0 !important;
+  justify-content: center;
+  animation: none;
+}
+.xhs-wa-float[aria-label] > span { display: none; }
+body:has(.contact-form-card:focus-within) .xhs-wa-float { display: none !important; }
