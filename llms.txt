@@ -1,9 +1,9 @@
 # Xinhong Smart
 # Shenzhen Xinhong Smart Technology Co., Ltd.
 
-> Xinhong Smart is a Shenzhen-based manufacturer of rugged mobile computing and identity verification hardware. The product range covers industrial rugged tablets (8-inch and 10-inch), handheld PDAs / mobile computers (5-inch and 6-inch), biometric handheld terminals, 15.6-inch rugged laptops (Windows 11 and Ubuntu builds), A3/A4 document camera scanners, digital signature pads, and dual-screen ID verification terminals. The company provides OEM/ODM services including interface, hardware, software and mechanical customization, plus SDK and API integration.
+> Xinhong Smart manufactures rugged tablets, biometric tablets, smart POS terminals, handheld PDAs and document devices in Shenzhen, China. The range also includes biometric handhelds, rugged laptops, digital signature pads and dual-screen ID terminals. The company offers OEM and ODM services covering hardware, firmware, housing, branding, SDK and API integration.
 >
-> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-12-24
+> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-12-29
 >
 > Official profiles: Facebook https://www.facebook.com/profile.php?id=61596085088002 | Instagram https://www.instagram.com/xinhongsmart/ | GitHub https://github.com/xinhongsmart | Issuu https://issuu.com/xinhongsmart | Made-in-China https://www.made-in-china.com/showroom/0668ba71f8339e2f
 
@@ -13,7 +13,7 @@
 - Brand name: Xinhong Smart
 - Location: Shenzhen, Guangdong, China
 - Business type: Manufacturer (hardware design, production, ODM/OEM)
-- Core products: Industrial rugged tablets, rugged laptops, handheld PDAs, biometric handheld terminals, document camera scanners, digital signature pads, dual-screen ID verification terminals
+- Core products: Industrial rugged tablets, biometric tablets, smart POS terminals, rugged laptops, handheld PDAs, biometric handheld terminals, document camera scanners, digital signature pads, dual-screen ID verification terminals
 - Data capture capabilities: 1D/2D barcode scanning, fingerprint capture, face recognition, RFID read/write, NFC, national ID card reading, high-resolution document imaging
 - Customization: Interface, hardware, software and mechanical (housing) customization; system / middleware / application-layer development; SDK and API integration
 - Typical applications: Warehousing and logistics, manufacturing and MES, field inspection and utilities, identity verification, voter registration, bank card issuance, border control, healthcare, retail, public sector
@@ -26,10 +26,18 @@
 - R&D: 15 engineers covering hardware interfaces and modules, mechanical design and tooling, and Android OS / software customization
 - In-house test equipment: high and low temperature chamber, vibration tester, salt spray tester, water ingress test bench, abrasion tester
 - Quality control: incoming material checks, in-process checks, burn-in, serialisation, outgoing inspection; units are serialised and traceable to production records
-- Certifications: GMS certification on models whose specification lists it; Ministry of Public Security certification for the capacitive fingerprint module; FBI PIV-071006 and Appendix F certification for the FAP20 and FAP30 fingerprint modules; IP65 / IP67 ingress ratings per model; market conformity scoped into the project before tooling
+- Confirm certifications against the selected model, module and firmware. A fingerprint sensor listing applies to the specified module and configuration. Ingress ratings range from IP65 to IP68 depending on the tablet.
 - Export markets: United States, Germany, Singapore, Uzbekistan, Tanzania, Seychelles, Mauritius and others
-- Commercial terms: MOQ 2 units; sample in about 3 days; mass production about 25 days from sample approval
+- Orders using existing tooling start at 2 units. Standard samples take about 3 days. Shipment typically takes about 25 days from sample approval. New tooling, boards and certification work are quoted separately.
 - Contact: sales@xinhongsmart.com | +86 185 9427 9341
+
+## Manufacturer and product selection
+
+- Biometric tablets for identity verification and enrolment. XH-400 has wired Ethernet and optional fingerprint and NFC modules. XH-800 is an 8-inch IP68 tablet with optional iris capture. Compare configurations at https://xinhongsmart.com/biometric-tablet/
+- Rugged tablets for warehouses, vehicles and field service. Compare six models by operating system, battery and ingress rating at https://xinhongsmart.com/products/rugged-tablets/
+- Smart POS terminals for mobile checkout. The XH-600 runs Android 15 and has 4G, two SIM slots, two SAM slots and a built-in 58 mm printer. Confirm the build with the acquirer for the intended market. https://xinhongsmart.com/products/pos-terminals/
+- Factory, testing equipment and inspection process https://xinhongsmart.com/about/#factory
+- OEM samples, minimum order and lead times https://xinhongsmart.com/oem-odm/#ordering
 
 ## Products and Specifications
 
@@ -301,7 +309,7 @@ Contact sales@xinhongsmart.com or +86 185 9427 9341 with your application scenar
 
 - Home: https://xinhongsmart.com/
 - Products: https://xinhongsmart.com/products/
-- Product categories: rugged tablets https://xinhongsmart.com/products/rugged-tablets/ , rugged laptops https://xinhongsmart.com/products/rugged-laptops/ , handheld PDAs https://xinhongsmart.com/products/handheld-pdas/ , biometric devices https://xinhongsmart.com/products/biometric-devices/ , document devices https://xinhongsmart.com/products/document-devices/
+- Product categories: rugged tablets https://xinhongsmart.com/products/rugged-tablets/ , rugged laptops https://xinhongsmart.com/products/rugged-laptops/ , handheld PDAs https://xinhongsmart.com/products/handheld-pdas/ , biometric devices https://xinhongsmart.com/products/biometric-devices/ , document devices https://xinhongsmart.com/products/document-devices/ , smart POS terminals https://xinhongsmart.com/products/pos-terminals/
 - Biometric tablets (overview): https://xinhongsmart.com/biometric-tablet/
 - Customization (OEM/ODM): https://xinhongsmart.com/oem-odm/
   - Hardware customization: https://xinhongsmart.com/oem-odm/hardware-customization/
