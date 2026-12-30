@@ -3,7 +3,7 @@
 
 > Xinhong Smart manufactures rugged tablets, biometric tablets, smart POS terminals, handheld PDAs and document devices in Shenzhen, China. The range also includes biometric handhelds, rugged laptops, digital signature pads and dual-screen ID terminals. The company offers OEM and ODM services covering hardware, firmware, housing, branding, SDK and API integration.
 >
-> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-12-29
+> Website: https://xinhongsmart.com/ | China site: https://www.xinhong.site/ | Sales: sales@xinhongsmart.com | Phone: +86 185 9427 9341 | Last updated: 2026-12-30
 >
 > Official profiles: Facebook https://www.facebook.com/profile.php?id=61596085088002 | Instagram https://www.instagram.com/xinhongsmart/ | GitHub https://github.com/xinhongsmart | Issuu https://issuu.com/xinhongsmart | Made-in-China https://www.made-in-china.com/showroom/0668ba71f8339e2f
 
@@ -205,6 +205,8 @@ URL: https://xinhongsmart.com/products/pos-terminals/xh-600/
 
 ## Technical Guides and Articles
 
+- How to Test a Rugged Biometric Tablet Before Ordering — Check the reader, count retries and follow one enrolment record from the tablet to your test system. https://xinhongsmart.com/insights/rugged-biometric-tablet-sample-test/
+- Dual SIM vs Dual SAM in Android POS Terminals — Two SIM slots, two SAM slots and one checkout. Find out which cards to order and how to test a lost connection. https://xinhongsmart.com/insights/android-pos-sim-vs-sam-cards/
 - What is a rugged laptop: a rugged laptop is defined by tested ingress, drop and temperature limits plus field-service features; IP65, IP67, a 1.22 m drop rating, -20 to +55 °C (-40 to +60 °C optional), hot-swap battery and Windows 11 or Ubuntu builds explained. https://xinhongsmart.com/insights/what-is-a-rugged-laptop/
 
 - Industrial PDA software configuration: the requirements to write into an order - Android build, scanner profile and scan intent, kiosk, MDM, network, updates and the acceptance test. https://xinhongsmart.com/insights/industrial-pda-software-configuration-requirements/
